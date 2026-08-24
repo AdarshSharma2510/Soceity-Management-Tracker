@@ -1,0 +1,22 @@
+# Frontend
+node_modules/
+dist/
+.env
+
+# Backend
+.venv/
+__pycache__/
+*.pyc
+.env
+*.db
+app/uploads/*
+!app/uploads/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+render.yaml
+DEPLOY.md 
+DESIGN.md 
+.claude
