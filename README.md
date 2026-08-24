@@ -8,6 +8,9 @@ production, console‑logged in development).
 
 ---
 
+Backend deployment : https://soceity-management-tracker.onrender.com/
+Frontend deployment : https://soceity-management-tracker.vercel.app/
+
 ## Architecture
 
 ```
